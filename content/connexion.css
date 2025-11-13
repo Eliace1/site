@@ -1,0 +1,119 @@
+/* Conteneur principal des formulaires */
+.forms {
+  background: #fff;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  width: 420px;
+  max-width: 90%;
+  margin: 80px auto;
+  padding: 30px;
+  transition: 0.3s ease;
+}
+
+.forms h1 {
+  text-align: center;
+  font-size: 26px;
+  color: #444;
+  margin-bottom: 25px;
+}
+
+.forms form {
+  display: flex;
+  flex-direction: column;
+}
+
+.forms label {
+  font-size: 15px;
+  color: #666;
+  margin: 10px 0 5px;
+}
+
+.forms input[type="text"],
+.forms input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.forms input:focus {
+  border-color: #53af57;
+  box-shadow: 0 0 5px rgba(83,175,87,0.3);
+}
+
+/* Bouton */
+.forms .button {
+  background: #2e7d32;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  margin-top: 20px;
+  padding: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.forms .button:hover,
+.forms .button:focus {
+  background-color: #43a047; /* vert plus clair au hover */
+  color: #ffffff;
+}
+
+/* Focus visible pour accessibilité */
+.button:focus {
+  outline: 2px solid #000;
+  outline-offset: 2px;
+}
+
+/* Onglets */
+.onglets {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.onglet a {
+  text-decoration: none;
+  padding: 10px 20px;
+  background: #ffffff;
+  color: #2e7d32;
+  font-weight: 600;
+  border-radius: 5px 5px 0 0;
+  transition: 0.3s;
+}
+
+.onglet.active a {
+  background: #fff;
+  color: #53af57;
+  border-bottom: 3px solid #53af57;
+}
+
+/* Messages d'erreur */
+.err {
+  color: #d32f2f; /* rouge accessible */
+  text-align: center;
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .forms {
+    width: 90%;
+    margin: 40px auto;
+    padding: 20px;
+  }
+}
+
+/* Accessibilité : réduire les animations si l’utilisateur préfère */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

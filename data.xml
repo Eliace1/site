@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<slider>
+    <slide>
+        <id>1</id>
+        <image src="images/img1.webp" format="webp"/>
+        <description>Les belles planches</description>
+    </slide>
+    <slide>
+        <id>2</id>
+        <image src="images/img2.webp" format="webp"/>
+        <description>Pour les amateurs...</description>
+    </slide>
+    <slide>
+        <id>3</id>
+        <image src="images/img3.webp" format="webp"/>
+        <description>Le site</description>
+    </slide>
+    <slide>
+        <id>4</id>
+        <image src="images/img4.webp" format="webp"/>
+        <description>Le bois !</description>
+    </slide>
+</slider>
